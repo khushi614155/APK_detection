@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --dark-bg: #121212;
+    --card-bg: rgba(255, 255, 255, 0.05);
+    --neon-blue: #0ff;
+    --danger-red: #ff4444;
+    --safe-green: #44ff44;
+    --text-primary: #ffffff;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--text-primary);
+    font-family: 'Inter', sans-serif;
+}
+
+.font-orbitron { font-family: 'Orbitron', sans-serif; }
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+}
+
+.neon-glow { box-shadow: 0 0 10px var(--neon-blue), 0 0 20px rgba(0, 255, 255, 0.3); }
+
+.btn-neon {
+    background: linear-gradient(45deg, var(--neon-blue), #00b3b3);
+    color: black;
+    transition: all 0.3s ease;
+}
+
+.btn-neon:hover { transform: translateY(-2px); box-shadow: 0 0 15px var(--neon-blue); }
+
+.upload-zone { border: 2px dashed var(--neon-blue); transition: 0.3s; }
+.upload-zone.dragover { background: rgba(0, 255, 255, 0.1); }
+
+.page { display: none; animation: fadeIn 0.5s ease-in-out; }
+.page.active { display: block; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.chart-container { position: relative; height: 250px; width: 100%; }
